@@ -1,6 +1,6 @@
 Filer Roadmap:
 
- * Support Brackets, and other applications
+ * ~~Support Brackets, and other applications~~
  * Support for DropBox and other clouds
  * Shared cross-domain storage and API
    * DropBox clone that isn't in the cloud
@@ -42,7 +42,7 @@ Filer Roadmap:
    * XHR provider from browser to server
      * would need transactions and explicit commit/abort for this to work
  * Offline AppCache Replacement
-   * storing scripts in file system
+   * ~~storing scripts in file system~~
    * build a web server to allow viewing sotred html/css/js?
    * https://bugzilla.mozilla.org/show_bug.cgi?id=898524
    * Install an app in Filer, and then update an app using git pull (js-git), or use Bower to allow you to install direct into Filer
@@ -58,14 +58,14 @@ Filer Roadmap:
    * URLs to files in Filer (https://filer.io/asdlk234sf)
    * Propsal - service where filer.io hosts a node.js based Filer instance for you for async, high availablity (thin node.js or even Browser REST layer over S3)
    * Use Persona?
- * Filer Shell
+ * ~~Filer Shell~~
    * Need to figure out capabilities for being able to control
  * Killer demo
    * Reaching out to people we know who have apps/demos/ that we could support with a fs
    * Save/Load feature for pdf.js
      * When you open a pdf, you can save it into Filer
      * PDF.js can then show you all the PDFs you've saved in Filer in the past
-   * Brackets made into a more complete demo
+   * ~~Brackets made into a more complete demo~~
    * Cloud9 with Filer file system
    * ymacs with Filer file system
    * Could reach out to http://n-e-r-v-o-u-s.com/blog/

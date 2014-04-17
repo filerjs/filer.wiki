@@ -1,3 +1,5 @@
+I wanted a rough idea of where we are with performance.
+
 ## Chrome
 ### ?filer-providerType=indexeddb&iterations=20
 ````

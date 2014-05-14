@@ -48,6 +48,7 @@ med_abs_dev: 0
 ````
 
 ## High-level cost breakdown
+This is the cost for each operation in the benchmark running in Chrome on the memory provider.
 ````
 mkdir 49
 stat 19

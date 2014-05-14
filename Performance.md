@@ -66,3 +66,20 @@ rmdir 40
 ## Investigation
 #### Is internal queuing expensive?
 In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.
+
+#### asyncCallback
+I replaced asyncCallback in the memory provider with this
+
+````
+// var asyncCallback = require('async').nextTick;
+var asyncCallback = function(fn) { fn.call(); };
+````
+
+All unit tests pass and the perf results look like this:
+
+````
+mean	13.1 ms
+min	2
+max	105
+med_abs_dev	1
+````

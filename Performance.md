@@ -63,6 +63,84 @@ unlink 43
 rmdir 40
 ````
 
+Costs for each operation running in Chrome on the indexeddb provider. Added timers for `get` and `put` provider operations.
+````
+get: 0.287ms
+put: 0.339ms
+put: 0.378ms
+put: 0.288ms
+timestamp_begin
+get: 29.368ms
+get: 0.237ms
+get: 0.164ms
+get: 0.196ms
+get: 0.197ms
+get: 0.214ms
+put: 0.223ms
+put: 0.170ms
+put: 0.177ms
+put: 0.201ms
+mkdir 45 
+get: 37.336ms
+get: 0.166ms
+get: 0.172ms
+get: 0.152ms
+stat 39
+get: 0.344ms
+get: 0.158ms
+get: 0.136ms
+get: 0.139ms
+get: 0.116ms
+put: 0.177ms
+put: 0.209ms
+put: 0.158ms
+put: 0.173ms
+open 4
+get: 38.869ms
+get: 0.202ms
+put: 0.143ms
+put: 0.168ms
+put: 0.144ms
+write 41
+close 0
+get: 54.417ms
+get: 0.215ms
+get: 0.128ms
+get: 0.138ms
+get: 0.123ms
+get: 0.135ms
+stat 56 
+get: 0.341ms
+get: 0.181ms
+get: 0.178ms
+get: 0.165ms
+get: 0.158ms
+get: 0.155ms
+open 3 
+get: 0.372ms
+get: 0.189ms
+read 1
+close 0
+get: 0.932ms
+get: 3.881ms
+get: 0.243ms
+get: 0.178ms
+get: 0.224ms
+get: 0.263ms
+put: 0.228ms
+put: 0.232ms
+unlink 10
+get: 27.969ms
+get: 0.182ms
+get: 1.656ms
+get: 0.143ms
+get: 0.109ms
+put: 0.146ms
+put: 0.148ms
+rmdir 33
+timestamp_end
+````
+
 ## Investigation
 #### Is internal queuing expensive?
 In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.

@@ -1,4 +1,9 @@
-I wanted a rough idea of where we are with performance.
+I wanted a rough idea of where we are with performance. The data below suggest a few things:
+
+* Filer is about 2 orders of magnitude slower than Node's fs API
+* Filer performance in Chrome is not bound by IndexedDB, though chances are it will be once I start making performance improvements in Filer.
+
+See data below.
 
 ## Chrome
 ### ?filer-providerType=indexeddb&iterations=20

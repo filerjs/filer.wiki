@@ -46,3 +46,22 @@ min: 0
 max: 3
 med_abs_dev: 0
 ````
+
+## High-level cost breakdown
+````
+mkdir 49
+stat 19
+open 40
+write 24
+close 0
+stat 28
+open 25
+read 10
+close 0
+unlink 43
+rmdir 40
+````
+
+## Investigation
+### Is internal queuing expensive?
+In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.

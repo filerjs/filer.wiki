@@ -75,11 +75,11 @@ I replaced asyncCallback in the memory provider with this
 var asyncCallback = function(fn) { fn.call(); };
 ````
 
-All unit tests pass and the perf results look like this:
+All unit tests pass and the perf results look like this (100 iterations in Chrome):
 
 ````
-mean	13.1 ms
-min	2
-max	105
+mean	8.19 ms
+min	5
+max	16
 med_abs_dev	1
 ````

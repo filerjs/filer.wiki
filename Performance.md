@@ -2,6 +2,7 @@ I wanted a rough idea of where we are with performance. The data below suggest a
 
 * Filer is currently about 2-3 (probably closer to 3) orders of magnitude slower than Node's fs API.
 * Filer performance in Chrome is not bound by IndexedDB (assuming the memory provider implementation is optimal, which is probably false), though chances are it will be once I start making performance improvements in Filer.
+* Based on the delays in get/put, it doesn't seem like caching will solve that particular performance issue since we would still need at least one get to make sure the root block is unchanged before we can use the cache.
 
 See data below.
 

@@ -63,5 +63,5 @@ rmdir 40
 ````
 
 ## Investigation
-### Is internal queuing expensive?
+#### Is internal queuing expensive?
 In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.

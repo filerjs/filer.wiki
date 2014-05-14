@@ -63,7 +63,7 @@ unlink 43
 rmdir 40
 ````
 
-Costs for each operation running in Chrome on the indexeddb provider. Added timers for `get` and `put` provider operations.
+I wanted to know if get/put could account for slowness on the indexeddb provider. Costs for each operation running in Chrome on the indexeddb provider. Added timers for `get` and `put` provider operations.
 ````
 get: 0.287ms
 put: 0.339ms
@@ -143,10 +143,10 @@ timestamp_end
 
 ## Investigation
 #### Is internal queuing expensive?
-In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.
+@humphd suggested that internal queuing might be a performance hit. I wanted to see if that was true. In the cost breakdown above, `close` is inexpensive in spite of being invoked by `queueOrRun`.
 
 #### asyncCallback
-I replaced asyncCallback in the memory provider with this
+I wondered if asyncCallback might be causing the memory provider to be extra slow. I replaced asyncCallback in the memory provider with this
 
 ````
 // var asyncCallback = require('async').nextTick;

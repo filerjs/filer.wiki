@@ -18,6 +18,10 @@ An application may have several filer instances: one application-wide instance (
 
 IndexedDB object stores should be encrypted to prevent unauthorized access to private data by either a malicious application or by access to the OS filesystem directly.
 
+## Filesystem mounts
+
+Mounts are currently done in software, but it's useful and familiar to mount other filesystems onto an existing directory tree. Mounts would be in-memory (not stored to IndexedDB). Support for mounting local instances (from the same machine) as well as remote instance (from filer.io using third-party iframe) would be awesome.
+
 # Enhancements
 
 ## Promise API with async/await support

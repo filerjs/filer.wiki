@@ -22,7 +22,7 @@ IndexedDB object stores should be encrypted to prevent unauthorized access to pr
 
 Mounts are currently done in software, but it's useful and familiar to mount other filesystems onto an existing directory tree. Mounts would be in-memory (not stored to IndexedDB). Support for mounting local instances (from the same machine) as well as remote instance (from filer.io using third-party iframe) would be awesome.
 
-The application would start with an initial virtual filesystem and would layer mounted filesystems on top, much as Linux does.
+The application would start with an initial virtual filesystem and would layer mounted filesystems on top, much as Linux does. This is also a good place to do caching.
 
 ## Filer shell (FiSH)
 

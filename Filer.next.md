@@ -37,3 +37,7 @@ The existing API uses callbacks. Enhance the API to return a promise when no cal
 ## ES classes
 
 Convert existing constructors to proper ES classes.
+
+# References
+
+* The [Linux Kernel Documentation](https://www.kernel.org/doc/Documentation/filesystems/) has some great reading on implementation details.
